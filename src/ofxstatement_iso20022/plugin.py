@@ -354,6 +354,8 @@ class Iso20022Parser(AbstractStatementParser):
                 return "CHECK"
             if family == "RCHQ" and crdeb == CD_CREDIT:
                 return "DEP"
+            if family == "CCRD" and crdeb == CD_DEBIT:
+                return "PAYMENT"
 
         if crdeb == CD_CREDIT:
             return "CREDIT"
